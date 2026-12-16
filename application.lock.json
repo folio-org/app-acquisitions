@@ -1,7 +1,7 @@
 {
-  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012666",
+  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012669",
   "name" : "app-acquisitions",
-  "version" : "2.1.0-SNAPSHOT.100200000012666",
+  "version" : "2.1.0-SNAPSHOT.100200000012669",
   "description" : "Application Descriptor Repository for the FOLIO Acquisitions application",
   "modules" : [ {
     "id" : "mod-organizations-2.3.0-SNAPSHOT.2095",
@@ -41,6 +41,10 @@
     "version" : "4.0.0-SNAPSHOT.2086"
   } ],
   "uiModules" : [ {
+    "id" : "folio_plugin-find-po-line-7.0.1099000000000187",
+    "name" : "folio_plugin-find-po-line",
+    "version" : "7.0.1099000000000187"
+  }, {
     "id" : "folio_organizations-7.1.1099000000000306",
     "name" : "folio_organizations",
     "version" : "7.1.1099000000000306"
@@ -84,10 +88,6 @@
     "id" : "folio_plugin-find-fund-4.2.1099000000000085",
     "name" : "folio_plugin-find-fund",
     "version" : "4.2.1099000000000085"
-  }, {
-    "id" : "folio_plugin-find-po-line-7.0.1099000000000184",
-    "name" : "folio_plugin-find-po-line",
-    "version" : "7.0.1099000000000184"
   } ],
   "dependencies" : [ {
     "name" : "app-platform-complete",
@@ -8073,7 +8073,7 @@
       }
     }
   }, {
-    "id" : "folio_plugin-find-po-line-7.0.1099000000000184",
+    "id" : "folio_plugin-find-po-line-7.0.1099000000000187",
     "name" : "Find and select PO lines plugin for Stripes",
     "requires" : [ {
       "id" : "acquisition-methods",
