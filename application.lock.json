@@ -1,7 +1,7 @@
 {
-  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012669",
+  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012670",
   "name" : "app-acquisitions",
-  "version" : "2.1.0-SNAPSHOT.100200000012669",
+  "version" : "2.1.0-SNAPSHOT.100200000012670",
   "description" : "Application Descriptor Repository for the FOLIO Acquisitions application",
   "modules" : [ {
     "id" : "mod-organizations-2.3.0-SNAPSHOT.2095",
@@ -41,9 +41,9 @@
     "version" : "4.0.0-SNAPSHOT.2086"
   } ],
   "uiModules" : [ {
-    "id" : "folio_plugin-find-po-line-7.0.1099000000000187",
-    "name" : "folio_plugin-find-po-line",
-    "version" : "7.0.1099000000000187"
+    "id" : "folio_receiving-9.0.1099000000000607",
+    "name" : "folio_receiving",
+    "version" : "9.0.1099000000000607"
   }, {
     "id" : "folio_organizations-7.1.1099000000000306",
     "name" : "folio_organizations",
@@ -60,10 +60,6 @@
     "id" : "folio_finance-9.1.1099000000000750",
     "name" : "folio_finance",
     "version" : "9.1.1099000000000750"
-  }, {
-    "id" : "folio_receiving-9.0.1099000000000604",
-    "name" : "folio_receiving",
-    "version" : "9.0.1099000000000604"
   }, {
     "id" : "folio_claims-3.0.1099000000000339",
     "name" : "folio_claims",
@@ -88,6 +84,10 @@
     "id" : "folio_plugin-find-fund-4.2.1099000000000085",
     "name" : "folio_plugin-find-fund",
     "version" : "4.2.1099000000000085"
+  }, {
+    "id" : "folio_plugin-find-po-line-7.0.1099000000000187",
+    "name" : "folio_plugin-find-po-line",
+    "version" : "7.0.1099000000000187"
   } ],
   "dependencies" : [ {
     "name" : "app-platform-complete",
@@ -7705,7 +7705,7 @@
       }
     }
   }, {
-    "id" : "folio_receiving-9.0.1099000000000604",
+    "id" : "folio_receiving-9.0.1099000000000607",
     "name" : "Description for receiving",
     "requires" : [ {
       "id" : "acquisition-piece-events",
