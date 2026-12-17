@@ -1,7 +1,7 @@
 {
-  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012670",
+  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012672",
   "name" : "app-acquisitions",
-  "version" : "2.1.0-SNAPSHOT.100200000012670",
+  "version" : "2.1.0-SNAPSHOT.100200000012672",
   "description" : "Application Descriptor Repository for the FOLIO Acquisitions application",
   "modules" : [ {
     "id" : "mod-organizations-2.3.0-SNAPSHOT.2095",
@@ -41,13 +41,9 @@
     "version" : "4.0.0-SNAPSHOT.2086"
   } ],
   "uiModules" : [ {
-    "id" : "folio_receiving-9.0.1099000000000607",
-    "name" : "folio_receiving",
-    "version" : "9.0.1099000000000607"
-  }, {
-    "id" : "folio_organizations-7.1.1099000000000306",
+    "id" : "folio_organizations-7.1.1099000000000315",
     "name" : "folio_organizations",
-    "version" : "7.1.1099000000000306"
+    "version" : "7.1.1099000000000315"
   }, {
     "id" : "folio_orders-10.0.1099000000001238",
     "name" : "folio_orders",
@@ -60,6 +56,10 @@
     "id" : "folio_finance-9.1.1099000000000750",
     "name" : "folio_finance",
     "version" : "9.1.1099000000000750"
+  }, {
+    "id" : "folio_receiving-9.0.1099000000000607",
+    "name" : "folio_receiving",
+    "version" : "9.0.1099000000000607"
   }, {
     "id" : "folio_claims-3.0.1099000000000339",
     "name" : "folio_claims",
@@ -6644,7 +6644,7 @@
     }
   } ],
   "uiModuleDescriptors" : [ {
-    "id" : "folio_organizations-7.1.1099000000000306",
+    "id" : "folio_organizations-7.1.1099000000000315",
     "name" : "Organizations",
     "requires" : [ {
       "id" : "acquisition-methods",
