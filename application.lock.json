@@ -1,9 +1,13 @@
 {
-  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012672",
+  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012679",
   "name" : "app-acquisitions",
-  "version" : "2.1.0-SNAPSHOT.100200000012672",
+  "version" : "2.1.0-SNAPSHOT.100200000012679",
   "description" : "Application Descriptor Repository for the FOLIO Acquisitions application",
   "modules" : [ {
+    "id" : "mod-finance-storage-9.0.0-SNAPSHOT.2201",
+    "name" : "mod-finance-storage",
+    "version" : "9.0.0-SNAPSHOT.2201"
+  }, {
     "id" : "mod-organizations-2.3.0-SNAPSHOT.2095",
     "name" : "mod-organizations",
     "version" : "2.3.0-SNAPSHOT.2095"
@@ -31,10 +35,6 @@
     "id" : "mod-finance-6.0.0-SNAPSHOT.2116",
     "name" : "mod-finance",
     "version" : "6.0.0-SNAPSHOT.2116"
-  }, {
-    "id" : "mod-finance-storage-9.0.0-SNAPSHOT.2198",
-    "name" : "mod-finance-storage",
-    "version" : "9.0.0-SNAPSHOT.2198"
   }, {
     "id" : "edge-orders-4.0.0-SNAPSHOT.2086",
     "name" : "edge-orders",
@@ -5576,7 +5576,7 @@
       }
     }
   }, {
-    "id" : "mod-finance-storage-9.0.0-SNAPSHOT.2198",
+    "id" : "mod-finance-storage-9.0.0-SNAPSHOT.2201",
     "name" : "Finance CRUD module",
     "requires" : [ {
       "id" : "base-url",
@@ -6511,7 +6511,7 @@
       "subPermissions" : [ "finance-storage.budgets.all", "finance-storage.expense-classes.all", "finance-storage.budget-expense-classes.all", "finance-storage.fiscal-years.all", "finance-storage.funds.all", "finance-storage.groups.all", "finance-storage.ledgers.all", "finance-storage.transactions.all", "finance-storage.transaction-totals.all", "finance-storage.fund-types.all", "finance-storage.fund-update-logs.all", "finance-storage.finance-data.all", "finance-storage.fiscal-year-hierarchy.all", "finance-storage.exchange-rate-source.all", "finance-storage.settings.all", "finance-storage.job-number.get" ]
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-finance-storage:9.0.0-SNAPSHOT.2198",
+      "dockerImage" : "folioci/mod-finance-storage:9.0.0-SNAPSHOT.2201",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
