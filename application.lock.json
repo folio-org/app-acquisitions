@@ -1,12 +1,12 @@
 {
-  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012679",
+  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012681",
   "name" : "app-acquisitions",
-  "version" : "2.1.0-SNAPSHOT.100200000012679",
+  "version" : "2.1.0-SNAPSHOT.100200000012681",
   "description" : "Application Descriptor Repository for the FOLIO Acquisitions application",
   "modules" : [ {
-    "id" : "mod-finance-storage-9.0.0-SNAPSHOT.2201",
-    "name" : "mod-finance-storage",
-    "version" : "9.0.0-SNAPSHOT.2201"
+    "id" : "mod-orders-14.0.0-SNAPSHOT.2698",
+    "name" : "mod-orders",
+    "version" : "14.0.0-SNAPSHOT.2698"
   }, {
     "id" : "mod-organizations-2.3.0-SNAPSHOT.2095",
     "name" : "mod-organizations",
@@ -15,10 +15,6 @@
     "id" : "mod-organizations-storage-5.1.0-SNAPSHOT.2128",
     "name" : "mod-organizations-storage",
     "version" : "5.1.0-SNAPSHOT.2128"
-  }, {
-    "id" : "mod-orders-14.0.0-SNAPSHOT.2684",
-    "name" : "mod-orders",
-    "version" : "14.0.0-SNAPSHOT.2684"
   }, {
     "id" : "mod-orders-storage-15.0.0-SNAPSHOT.2429",
     "name" : "mod-orders-storage",
@@ -35,6 +31,10 @@
     "id" : "mod-finance-6.0.0-SNAPSHOT.2116",
     "name" : "mod-finance",
     "version" : "6.0.0-SNAPSHOT.2116"
+  }, {
+    "id" : "mod-finance-storage-9.0.0-SNAPSHOT.2201",
+    "name" : "mod-finance-storage",
+    "version" : "9.0.0-SNAPSHOT.2201"
   }, {
     "id" : "edge-orders-4.0.0-SNAPSHOT.2086",
     "name" : "edge-orders",
@@ -840,7 +840,7 @@
       }
     }
   }, {
-    "id" : "mod-orders-14.0.0-SNAPSHOT.2684",
+    "id" : "mod-orders-14.0.0-SNAPSHOT.2698",
     "name" : "Orders Business Logic Module",
     "requires" : [ {
       "id" : "acquisitions-units-storage.units",
@@ -2017,7 +2017,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-orders:14.0.0-SNAPSHOT.2684",
+      "dockerImage" : "folioci/mod-orders:14.0.0-SNAPSHOT.2698",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
