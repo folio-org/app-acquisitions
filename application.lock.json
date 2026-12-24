@@ -1,13 +1,9 @@
 {
-  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012681",
+  "id" : "app-acquisitions-2.1.0-SNAPSHOT.100200000012682",
   "name" : "app-acquisitions",
-  "version" : "2.1.0-SNAPSHOT.100200000012681",
+  "version" : "2.1.0-SNAPSHOT.100200000012682",
   "description" : "Application Descriptor Repository for the FOLIO Acquisitions application",
   "modules" : [ {
-    "id" : "mod-orders-14.0.0-SNAPSHOT.2698",
-    "name" : "mod-orders",
-    "version" : "14.0.0-SNAPSHOT.2698"
-  }, {
     "id" : "mod-organizations-2.3.0-SNAPSHOT.2095",
     "name" : "mod-organizations",
     "version" : "2.3.0-SNAPSHOT.2095"
@@ -15,6 +11,10 @@
     "id" : "mod-organizations-storage-5.1.0-SNAPSHOT.2128",
     "name" : "mod-organizations-storage",
     "version" : "5.1.0-SNAPSHOT.2128"
+  }, {
+    "id" : "mod-orders-14.0.0-SNAPSHOT.2698",
+    "name" : "mod-orders",
+    "version" : "14.0.0-SNAPSHOT.2698"
   }, {
     "id" : "mod-orders-storage-15.0.0-SNAPSHOT.2429",
     "name" : "mod-orders-storage",
@@ -41,6 +41,10 @@
     "version" : "4.0.0-SNAPSHOT.2086"
   } ],
   "uiModules" : [ {
+    "id" : "folio_finance-9.1.1099000000000761",
+    "name" : "folio_finance",
+    "version" : "9.1.1099000000000761"
+  }, {
     "id" : "folio_organizations-7.1.1099000000000315",
     "name" : "folio_organizations",
     "version" : "7.1.1099000000000315"
@@ -52,10 +56,6 @@
     "id" : "folio_invoice-8.1.1099000000000580",
     "name" : "folio_invoice",
     "version" : "8.1.1099000000000580"
-  }, {
-    "id" : "folio_finance-9.1.1099000000000750",
-    "name" : "folio_finance",
-    "version" : "9.1.1099000000000750"
   }, {
     "id" : "folio_receiving-9.0.1099000000000607",
     "name" : "folio_receiving",
@@ -7414,7 +7414,7 @@
       }
     }
   }, {
-    "id" : "folio_finance-9.1.1099000000000750",
+    "id" : "folio_finance-9.1.1099000000000761",
     "name" : "Description for ui-finance",
     "requires" : [ {
       "id" : "acquisitions-units",
